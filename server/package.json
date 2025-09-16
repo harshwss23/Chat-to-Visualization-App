@@ -1,0 +1,23 @@
+{
+    "name": "chat-to-viz-server",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "start": "node --env-file=.env --enable-source-maps dist/index.js",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "nanoid": "^5.0.7"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "tslib": "^2.6.3",
+        "tsx": "^4.15.7",
+        "typescript": "^5.4.5"
+    }
+}

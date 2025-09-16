@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat-to-Visualization</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: ui-sans-serif, system-ui, -apple-system;
+        }
+        
+        .app {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            height: 100vh;
+        }
+        
+        .left {
+            background: #fafafa;
+            border-right: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .right {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header {
+            padding: 12px 16px;
+            border-bottom: 1px solid #eee;
+            font-weight: 600;
+        }
+        
+        .panel {
+            padding: 12px 16px;
+            overflow: auto;
+        }
+        
+        .controls {
+            border-top: 1px solid #eee;
+            padding: 12px 16px;
+            display: flex;
+            gap: 8px;
+        }
+        
+        button {
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+        }
+        
+        button:active {
+            transform: translateY(1px);
+        }
+        
+        canvas {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+        }
+        
+        .qa {
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 1px dashed #e5e5e5;
+        }
+        
+        .q {
+            font-weight: 600;
+        }
+        
+        .a {
+            margin-top: 4px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
